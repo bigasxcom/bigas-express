@@ -1,0 +1,7 @@
+{
+  "name": "Bigas Express",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
